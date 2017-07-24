@@ -4,6 +4,9 @@ First of all ,you should config a property file.In the file the user name and pa
 
 # create a topic
 
+
+
+
 # add a subscription
 
 # send a sms
