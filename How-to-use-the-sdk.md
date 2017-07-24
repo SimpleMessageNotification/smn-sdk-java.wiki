@@ -1,11 +1,11 @@
-#setting the project
+# setting the project
 
-#create a topic
+# create a topic
 
-#add a subscription
+# add a subscription
 
-#send a sms
+# send a sms
 
-#add message template
+# add message template
 
-#publish message
+# publish message
