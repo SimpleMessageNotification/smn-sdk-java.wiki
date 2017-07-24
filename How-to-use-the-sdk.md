@@ -3,6 +3,13 @@ First of all ,you should config a property file.In the file the user name and pa
 
 ## configure before using 
 
+### initialize the username ,password and regionname etc.
+
+```
+SmnConfiguration smnConfiguration = new SmnConfiguration();
+smnConfiguration.setFilepath("configure/configuration.properties");
+```
+
 ## topic operations
 
 ### create topic 
