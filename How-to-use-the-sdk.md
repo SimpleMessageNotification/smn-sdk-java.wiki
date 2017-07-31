@@ -2,7 +2,7 @@
 
 ## Maven compile smn sdk
 
-eclipse then right click pom.xml --> run as --> run configurations --> maven build --> right click --> new 
+eclipse right click pom.xml --> run as --> run configurations --> maven build --> right click --> new 
 
 in the panel maven goal input:
 
