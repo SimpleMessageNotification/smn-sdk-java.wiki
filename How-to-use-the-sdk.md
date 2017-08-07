@@ -6,7 +6,7 @@ eclipse right click pom.xml --> run as --> run configurations --> maven build --
 
 in the panel maven goal input:
 
-package shade:shade  -Dmaven.test.skip=true
+package  -Dmaven.test.skip=true
 
 eclipse starting to compiling the jar
 
