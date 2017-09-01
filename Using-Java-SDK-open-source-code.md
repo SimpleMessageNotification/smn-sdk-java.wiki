@@ -1,4 +1,4 @@
-## configure before using
+# configure before using
 
 ## Maven compile smn sdk
 
