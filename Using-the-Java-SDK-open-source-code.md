@@ -12,17 +12,6 @@ eclipse starting to compiling the jar
 
 select smn-sdk-java-xxx.jar and import into your own project
 
-## configure essential properties parameters
-
-
-in your properties,configure tenant_name ,user name ,password and so on
-
-you can custom your own properties as following:
-```
-SmnConfiguration smnConfiguration = new SmnConfiguration();
-smnConfiguration.setFilepath("your.properties");//默认 configure/configuration.properties
-```
-
 # setting the project
 First of all ,you should config a property file.In the file the user name and password section must be set so you own can acess the IAM to get token ,which allows you the privillege to perform the operation with the topics,the templates and so on
 
