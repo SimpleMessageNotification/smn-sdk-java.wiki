@@ -19,4 +19,12 @@
 
 在Eclipse中，依次选择菜单：工程，Properties，Java Build Path, Add JARs。选中您下载的JAR文件。
 
+# 开始使用
+以下这个代码示例向您展示了调用SMN服务SDK 的 3 个主要步骤：
+创建 实例并初始化
+创建 API 请求并设置参数
+发起请求并处理异常
+# API参考
+想知道具体的API及参数，请参考SMN消息服务的接口说明
+
 
