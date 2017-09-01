@@ -1,3 +1,5 @@
-Welcome to the smn-sdk-java wiki!
+# Java SDK 使用说明
 
-the smn api can be invoked follow the example in [how to use sdk](https://github.com/SimpleMessageNotification/smn-sdk-java/wiki/How-to-use-the-sdk) or [how to use sdk](https://github.com/SimpleMessageNotification/smn-sdk-java/wiki/%E6%80%8E%E6%A0%B7%E4%BD%BF%E7%94%A8)
+欢迎使用SMN服务（SDK）。SMN服务 Java SDK 让您不用复杂编程即可使用SMN服务。这里向您介绍如何获取SMN服务 Java SDK 并开始调用。
+
+
