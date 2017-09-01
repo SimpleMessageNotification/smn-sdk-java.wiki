@@ -34,12 +34,26 @@
 在自已工程里的配置文件里，配置用户名，密码，domainname,endpoint等参数
 
 ```
-SmnConfiguration smnConfiguration = new SmnConfiguration();
-smnConfiguration.setFilepath("your.properties");//默认 configure/configuration.properties
+# user name from iam
+iam.user.name=******
+# domain name from iam
+iam.domain.name=******
+# user passwd from iam
+iam.user.password=******
+# regionId 
+region.id=cn-north-1
+# smn.endpoint
+smn.endpoint=smn.cn-north-1.myhwclouds.com
+# iam endpoint
+iam.endpoint=iam.cn-north-1.myhwclouds.com
+
 ```
 
 ## 发送短信
 ```
+SmnConfiguration smnConfiguration = new SmnConfiguration();
+smnConfiguration.setFilepath("your.properties");//默认 configure/configuration.properties
+
 // 短信发送服务
 SmsService smsService = new SmsServiceImpl();
  // 加载配置，未设置加载路径默认加载相对路径config/configuaration.properties
