@@ -49,7 +49,7 @@ iam.endpoint=iam.cn-north-1.myhwclouds.com
 
 ```
 
-## 发送短信
+## 发送短信样例
 ```
 
 // 加载配置，未设置加载路径默认加载相对路径config/configuaration.properties
