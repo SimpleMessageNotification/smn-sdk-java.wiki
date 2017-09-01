@@ -52,7 +52,7 @@ iam.endpoint=iam.cn-north-1.myhwclouds.com
 ## 发送短信
 ```
 
- // 加载配置，未设置加载路径默认加载相对路径config/configuaration.properties
+// 加载配置，未设置加载路径默认加载相对路径config/configuaration.properties
 SmnConfiguration smnConfiguration = new SmnConfiguration();
 smnConfiguration.setFilepath("config/smn.properties");
 smnConfiguration.reload();
