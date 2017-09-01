@@ -1,6 +1,6 @@
 # Java SDK 使用说明
 
-欢迎使用SMN服务Java SDK。SMN服务Java SDK 能简化你使用SMN服务的复杂程度。这里向您介绍如何获取SMN服务Java SDK 并开始调用。
+欢迎使用SMN服务Java SDK。SMN服务Java SDK 能简化你使用SMN服务的复杂程度。这里向您介绍如何使用Java SDK 并开始调用。
 
 # 环境准备
 
@@ -15,7 +15,7 @@
 
 ## Eclipse 中使用SMN SDK包
 
-* 将下载的 smn-java-sdk-XXX.jar 文件复制到您的项目文件夹中。
+* 将下载的 smn-sdk-java-XXX.jar 文件复制到您的项目文件夹中。
 
 * 在Eclipse中，依次选择菜单：工程，Properties，Java Build Path, Add JARs。选中您下载的JAR文件。
 
@@ -51,15 +51,13 @@ iam.endpoint=iam.cn-north-1.myhwclouds.com
 
 ## 发送短信
 ```
-SmnConfiguration smnConfiguration = new SmnConfiguration();
-smnConfiguration.setFilepath("your.properties");//默认 configure/configuration.properties
 
-// 短信发送服务
-SmsService smsService = new SmsServiceImpl();
  // 加载配置，未设置加载路径默认加载相对路径config/configuaration.properties
 SmnConfiguration smnConfiguration = new SmnConfiguration();
 smnConfiguration.setFilepath("config/smn.properties");
 smnConfiguration.reload();
+// 短信发送服务
+SmsService smsService = new SmsServiceImpl();
 System.out.println(smnConfiguration.toString());
 smsService.setSmnConfiguration(smnConfiguration);
 
