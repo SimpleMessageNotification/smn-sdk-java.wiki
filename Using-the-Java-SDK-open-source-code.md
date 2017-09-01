@@ -10,7 +10,7 @@ package  -Dmaven.test.skip=true
 
 eclipse starting to compiling the jar
 
-select huawei-sdk-smn-0.1.0-BETA-shaded.jar and import into your own project
+select smn-sdk-java-xxx.jar and import into your own project
 
 ## configure essential properties parameters
 
