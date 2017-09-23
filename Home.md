@@ -10,8 +10,6 @@
 # SDK 获取和安装
 
 ##  获取 JAR 包
-
-不论您使用了Eclipse还是IntelliJ作为集成开发环境，您都可以通过导入JAR 包的方式来获取SMN 的Java SDK。<br/>
 SMN 服务的JAR 包可以在本项目里获取:[SDK的jar包下载地址](https://github.com/SimpleMessageNotification/smn-sdk-java/tree/master/smn-sdk-java-example/SmnExample/lib)  <br/>
 SMN 服务的JAR 包也可以自行打包获取.
 
