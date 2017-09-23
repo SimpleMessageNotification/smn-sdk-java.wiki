@@ -73,6 +73,6 @@ SMN 服务的JAR 包也可以自行打包获取.
 ```
 
 # API参考
-请参考[SMN消息服务接口说明](http://support.hwclouds.com/smn_dld/index.html)
+API或输入参数相关问题，请查阅[帮助中心](http://support.hwclouds.com/smn_dld/index.html)
 
 
