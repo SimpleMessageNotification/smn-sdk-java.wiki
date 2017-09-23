@@ -71,6 +71,6 @@
 ```
 
 # API参考
-API或输入参数相关问题，请查阅[帮助中心](http://support.hwclouds.com/smn_dld/index.html)
+API或输入参数相关问题，请查阅[帮助中心](http://support.hwclouds.com/api-smn/zh-cn_topic_0036017317.html)
 
 
