@@ -5,13 +5,13 @@
 # 环境准备
 
 * 1、Java SDK 适用于JDK 6及以上版本。
-* 2、要使SMN Java SDK，您需要一个账号。
+* 2、您需要一个华为云账号。
 
 # SDK 获取和安装
 
 ## 在集成开发环境（IDE）中导入 JAR 包
 
-不论您使用了Eclipse还是IntelliJ作为集成开发环境，您都可以通过导入JAR 包的方式来获取SMN 的Java SDK。SMN 服务的JAR 包可以在本项目里获取
+不论您使用了Eclipse还是IntelliJ作为集成开发环境，您都可以通过导入JAR 包的方式来获取SMN 的Java SDK。SMN 服务的JAR 包可以在本项目里获取。
 
 ## Eclipse 中使用SMN SDK包
 
