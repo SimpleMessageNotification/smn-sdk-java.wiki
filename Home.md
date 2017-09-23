@@ -9,32 +9,32 @@
 
 # SDK 获取和安装
 
-## 在集成开发环境（IDE）中导入 JAR 包
+##  获取 JAR 包
 
-不论您使用了Eclipse还是IntelliJ作为集成开发环境，您都可以通过导入JAR 包的方式来获取SMN 的Java SDK。SMN 服务的JAR 包可以在本项目里获取。
+不论您使用了Eclipse还是IntelliJ作为集成开发环境，您都可以通过导入JAR 包的方式来获取SMN 的Java SDK。<br/>
+SMN 服务的JAR 包可以在本项目里获取:[SDK的jar包下载地址](https://github.com/SimpleMessageNotification/smn-sdk-java/tree/master/smn-sdk-java-example/SmnExample/lib)  <br/>
+SMN 服务的JAR 包也可以自行打包获取.
 
-## Eclipse 中使用SMN SDK包
+## 引入JAR包
 
-* 将下载的 smn-sdk-java-XXX.jar 文件复制到您的项目文件夹中。
-
-* 在Eclipse中，依次选择菜单：工程，Properties，Java Build Path, Add JARs。选中您下载的JAR文件。
-
+* 在Eclipse中，依次选择菜单：工程-> Properties -> Java Build Path -> Add JARs。导入SDK的JAR文件。
+* 在IntelliJ中，依次选择菜单： File -> Project Structure -> Modules -> Dependencies -> "+" -> "Jars or directories"
 # 开始使用
 
 以下这个代码示例向您展示了调用SMN服务SDK 的 3 个主要步骤：
 
-* 创建 实例并初始化
+* 创建服务实例
 
-* 创建 API 请求并设置参数
+* 设置配置对象和请求对象
 
-* 发起请求并处理异常
+* 发送请求并处理
 
 ## 发送短信样例
 ```
 
         // 短信发送服务
         SmsService smsService = new SmsServiceImpl();
-        // 设置必要请求参数
+        // 设置必要配置对象
         SmnConfiguration smnConfiguration = new SmnConfiguration();
         // 设置DomainName
         smnConfiguration.setDomainName("liuqiangqiang");
@@ -73,6 +73,6 @@
 ```
 
 # API参考
-想知道具体的API及参数，请参考SMN消息服务的接口说明
+请参考[SMN消息服务接口说明](http://support.hwclouds.com/smn_dld/index.html)
 
 
