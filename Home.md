@@ -40,7 +40,7 @@
         smnConfiguration.setUserName("liuqiangqiang");
         // 设置密码
         smnConfiguration.setPassword("****");
-        // 设置访问的地狱
+        // 设置访问的区域
         // 华为云华北区 cn-north-1
         // 华为云华南区 cn-sourth-1
         // 华为华东区 cn-east-2
