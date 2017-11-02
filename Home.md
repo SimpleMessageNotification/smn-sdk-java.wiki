@@ -29,6 +29,7 @@
 
 ## 发送短信样例
 ```
+       // 设置用户名、密码、DomainName、访问的区域
         CloudAccount cloudAccount = new CloudAccount(
                 "******",
                 "******",
