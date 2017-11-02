@@ -29,24 +29,33 @@
 
 ## 发送短信样例
 ```
+        CloudAccount cloudAccount = new CloudAccount(
+                "******",
+                "******",
+                "******",
+                "cn-north-1");
 
-        // 短信发送服务
-        SmsService smsService = new SmsServiceImpl();
-        // 设置必要配置对象
-        SmnConfiguration smnConfiguration = new SmnConfiguration();
-        // 设置DomainName
-        smnConfiguration.setDomainName("liuqiangqiang");
-        // 设置用户名
-        smnConfiguration.setUserName("liuqiangqiang");
-        // 设置密码
-        smnConfiguration.setPassword("****");
-        // 设置访问的区域
-        // 华为云华北区 cn-north-1
-        // 华为云华南区 cn-sourth-1
-        // 华为华东区 cn-east-2
-        smnConfiguration.setRegionId("cn-north-1");
-        // 设置配置信息
-        smsService.setSmnConfiguration(smnConfiguration);
+        // if you want custom HTTP parameters
+        // or use http proxy, you can use like this
+        //ClientConfiguration clientConfiguration = new ClientConfiguration();
+        // if you want not use http proxy ,the proxyHost, proxyPort, proxyUserName
+        // and proxyPassword not need to set
+        //clientConfiguration.setProxyHost("proxycn2.huawei.com");
+        //clientConfiguration.setProxyPort(8080);
+        // password or username is optional
+        //clientConfiguration.setProxyUserName("******");
+        //clientConfiguration.setProxyPassword("******");
+        // timeout params
+        //clientConfiguration.setConnectTimeOut(300000);
+        //clientConfiguration.setSocketTimeOut(300000);
+        //CloudAccount cloudAccount = new CloudAccount(
+        //        "******",
+        //        "******",
+        //       "******",
+        //       "cn-north-1",
+        //       clientConfiguration);
+        // 
+        smnClient smnClient = cloudAccount.getSmnClient();
 
         // 构造请求对象
         SmsPublishRequest smsPublishRequest = new SmsPublishRequest();
@@ -65,7 +74,7 @@
         smsPublishRequest.setSignId(signId);
 
         // 发送短信
-        HttpResponse res = smsService.smsPublish(smsPublishRequest);
+        HttpResponse res = smnClient.smsPublish(smsPublishRequest);
         System.out.println(res);
 
 ```
