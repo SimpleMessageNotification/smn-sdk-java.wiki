@@ -39,7 +39,7 @@
         //如果需要自定义http参数或者使用代理，可以实例化ClientConfiguration并设置相关参数，
        // 然后按以下方式实例化CloudAccount
         //ClientConfiguration clientConfiguration = new ClientConfiguration();
-        //clientConfiguration.setProxyHost("proxycn2.huawei.com");
+        //clientConfiguration.setProxyHost("******");
         //clientConfiguration.setProxyPort(8080);
         //clientConfiguration.setProxyUserName("******");
         //clientConfiguration.setProxyPassword("******");
