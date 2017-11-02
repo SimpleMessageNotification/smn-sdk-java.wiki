@@ -35,26 +35,21 @@
                 "******",
                 "cn-north-1");
 
-        // if you want custom HTTP parameters
-        // or use http proxy, you can use like this
+        //如果需要自定义http参数或者使用代理，可以实例化ClientConfiguration并设置相关参数，
+       // 然后按以下方式实例化CloudAccount
+
         //ClientConfiguration clientConfiguration = new ClientConfiguration();
-        // if you want not use http proxy ,the proxyHost, proxyPort, proxyUserName
-        // and proxyPassword not need to set
         //clientConfiguration.setProxyHost("proxycn2.huawei.com");
         //clientConfiguration.setProxyPort(8080);
-        // password or username is optional
         //clientConfiguration.setProxyUserName("******");
         //clientConfiguration.setProxyPassword("******");
-        // timeout params
         //clientConfiguration.setConnectTimeOut(300000);
         //clientConfiguration.setSocketTimeOut(300000);
-        //CloudAccount cloudAccount = new CloudAccount(
-        //        "******",
-        //        "******",
-        //       "******",
-        //       "cn-north-1",
-        //       clientConfiguration);
-        // 
+        // CloudAccount cloudAccount = new CloudAccount("YourAccountUserName",
+       //         "YourAccountPassword", "YourAccountDomainName",
+       //         "YourRegionId", clientConfiguration);
+
+       // CloudAccount和SmnClient只需初始化一次，单例实现即可
         smnClient smnClient = cloudAccount.getSmnClient();
 
         // 构造请求对象
