@@ -29,12 +29,12 @@
 
 ## 发送短信样例
 ```
-       // 设置用户名、密码、DomainName、访问的区域
+       // 设置用户名、密码、DomainName、访问的区域(比如cn-north-1)
         CloudAccount cloudAccount = new CloudAccount(
-                "******",
-                "******",
-                "******",
-                "cn-north-1");
+                "YourAccountUserName",
+                "YourAccountPassword",
+                "YourAccountDomainName",
+                "YourRegionId");
 
         //如果需要自定义http参数或者使用代理，可以实例化ClientConfiguration并设置相关参数，
        // 然后按以下方式实例化CloudAccount
