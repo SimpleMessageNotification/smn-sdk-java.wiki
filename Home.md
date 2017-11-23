@@ -29,7 +29,7 @@
 
 ## 发送短信样例
 ```
-       // 设置用户名、密码、DomainName、访问的区域(比如cn-north-1)
+       // 设置用户名、密码、DomainName、访问的区域(比如cn-north-1)，请将以下参数设置为您自己的参数
         CloudAccount cloudAccount = new CloudAccount(
                 "YourAccountUserName",
                 "YourAccountPassword",
