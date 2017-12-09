@@ -51,7 +51,7 @@
        //         "YourRegionId", clientConfiguration);
 
        // CloudAccount和SmnClient只需初始化一次，单例实现即可
-        smnClient smnClient = cloudAccount.getSmnClient();
+        SmnClient smnClient = cloudAccount.getSmnClient();
 
         // 构造请求对象
         SmsPublishRequest smsPublishRequest = new SmsPublishRequest();
