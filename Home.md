@@ -85,8 +85,8 @@
 ```
         // aksk authentication
         CloudAccount cloudAccount = new CloudAccount(
-        "access key id",
-        "secret access key",
+        "Access key id",
+        "Secret access key",
         "YourRegionId");
         // CloudAccount和SmnClient只需初始化一次，单例实现即可
         SmnClient smnClient = cloudAccount.getSmnClient();
@@ -100,11 +100,11 @@
        //如果需要自定义http参数或者使用代理，可以实例化ClientConfiguration并设置相关参数，
        // 然后按以下方式实例化CloudAccount
         ClientConfiguration clientConfiguration = new ClientConfiguration();
+       //代理设置，不使用代理可以不设置
         clientConfiguration.setProxyHost("******");
         clientConfiguration.setProxyPort(8080);
         clientConfiguration.setProxyUserName("******");
         clientConfiguration.setProxyPassword("******");
-
         // 单位毫秒
         clientConfiguration.setConnectTimeOut(30000);
         clientConfiguration.setSocketTimeOut(30000);
@@ -112,10 +112,12 @@
         CloudAccount cloudAccount = new CloudAccount("YourAccountUserName",
                 "YourAccountPassword", "YourAccountDomainName",
                 "YourRegionId", clientConfiguration);
+
         // 以AKSK方式创建CloudAccount， 并设置 clientConfiguration方式如下
-        // CloudAccount cloudAccount = new CloudAccount( "access key id", 
-        // "secret access key", "cn-north-1", 
+        // CloudAccount cloudAccount = new CloudAccount( "Access key id", 
+        // "Secret access key", "cn-north-1", 
         // clientConfiguration);
+
        // CloudAccount和SmnClient只需初始化一次，单例实现即可
         SmnClient smnClient = cloudAccount.getSmnClient();
 ```
