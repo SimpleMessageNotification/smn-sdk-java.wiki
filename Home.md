@@ -28,20 +28,15 @@
     <systemPath>${project.basedir}/lib/cloud-java-sdk-smn-1.0.0.jar</systemPath>
 </dependency>
 ``` 
-### 方式二：在集成开发环境（IDE）中导入JAR包
-* 在Eclipse中，依次选择菜单：工程-> Properties -> Java Build Path -> Add JARs。导入SDK的JAR文件。
-* 在IntelliJ中，依次选择菜单： File -> Project Structure -> Modules -> Dependencies -> "+" -> "Jars or directories"
+### 方式二：在集成开发环境（IDE）中导入JAR包  
+* 在Eclipse中，依次选择菜单：工程-> Properties -> Java Build Path -> Add JARs。导入SDK的JAR文件。  
+* 在IntelliJ IDEA中，依次选择菜单： File -> Project Structure -> Modules -> Dependencies -> "+" -> "Jars or directories"  
 
-
-# 开始使用
-
-以下这个代码示例向您展示了调用SMN服务SDK 的 3 个主要步骤：
-
-* 1、创建服务实例(以下代码示例给您展示使用华为云账号名、密码方式创建)
-
-* 2、设置配置对象和请求对象
-
-* 3、发送请求并处理
+# 开始使用  
+以下这个代码示例向您展示了调用SMN服务SDK 的 3 个主要步骤：  
+* 1、创建服务实例(以下代码示例给您展示使用华为云账号名、密码方式创建)  
+* 2、设置配置对象和请求对象  
+* 3、发送请求并处理  
 
 ## 发送短信样例 
 ```
