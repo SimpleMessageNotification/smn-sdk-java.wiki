@@ -115,7 +115,7 @@
 
         // 以AKSK方式创建CloudAccount， 并设置 clientConfiguration方式如下
         // CloudAccount cloudAccount = new CloudAccount( "Access key id", 
-        // "Secret access key", "cn-north-1", 
+        // "Secret access key", "YourRegionId", 
         // clientConfiguration);
 
        // CloudAccount和SmnClient只需初始化一次，单例实现即可
