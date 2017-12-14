@@ -62,7 +62,7 @@
         // 短信内容
         String message = "test message";
         // 短信签名,需要在消息通知服务的自助页面申请签名，申请办理时间约2天
-        String signId = "6be340e91e5241e4b5d85837e6709104";
+        String signId = "6be340e91e52********7e6709104";
 
         // 设置手机号码
         smsPublishRequest.setEndpoint(phone);
