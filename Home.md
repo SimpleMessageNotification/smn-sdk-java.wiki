@@ -121,7 +121,7 @@
 ```
 
 # CloudAccount参数说明
-请查阅消息通知服务SDK JAVA开发指南[开始使用章节](http://support.huaweicloud.com/devg-smn-sdk/zh-cn_topic_0085053551.html)  
+请查阅消息通知服务SDK JAVA开发指南[开始使用](http://support.huaweicloud.com/devg-smn-sdk/zh-cn_topic_0085053551.html)章节
 # API参考
 API或输入参数相关问题，请查阅[API文档](http://support.hwclouds.com/api-smn/zh-cn_topic_0036017317.html)
 
