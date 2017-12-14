@@ -81,7 +81,7 @@
 
 ```
 
-## 以AK/SK访问密钥方式创建实例  
+## 以AK/SK访问密钥方式创建服务实例  
 ```
         // aksk authentication
         CloudAccount cloudAccount = new CloudAccount(
