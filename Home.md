@@ -37,11 +37,11 @@
 
 以下这个代码示例向您展示了调用SMN服务SDK 的 3 个主要步骤：
 
-* 创建服务实例(以下代码示例给您展示使用华为云账号名、密码方式创建)
+* 1、创建服务实例(以下代码示例给您展示使用华为云账号名、密码方式创建)
 
-* 设置配置对象和请求对象
+* 2、设置配置对象和请求对象
 
-* 发送请求并处理
+* 3、发送请求并处理
 
 ## 发送短信样例 
 ```
@@ -52,20 +52,6 @@
                 "YourAccountPassword",
                 "YourAccountDomainName",
                 "YourRegionId");
-
-        //如果需要自定义http参数或者使用代理，可以实例化ClientConfiguration并设置相关参数，
-       // 然后按以下方式实例化CloudAccount
-        //ClientConfiguration clientConfiguration = new ClientConfiguration();
-        //clientConfiguration.setProxyHost("******");
-        //clientConfiguration.setProxyPort(8080);
-        //clientConfiguration.setProxyUserName("******");
-        //clientConfiguration.setProxyPassword("******");
-        //clientConfiguration.setConnectTimeOut(300000);
-        //clientConfiguration.setSocketTimeOut(300000);
-        // CloudAccount cloudAccount = new CloudAccount("YourAccountUserName",
-       //         "YourAccountPassword", "YourAccountDomainName",
-       //         "YourRegionId", clientConfiguration);
-
        // CloudAccount和SmnClient只需初始化一次，单例实现即可
         SmnClient smnClient = cloudAccount.getSmnClient();
 
@@ -86,8 +72,12 @@
         smsPublishRequest.setSignId(signId);
 
         // 发送短信
-        HttpResponse res = smnClient.smsPublish(smsPublishRequest);
-        System.out.println(res);
+        try {
+           HttpResponse res = smnClient.smsPublish(smsPublishRequest);
+           System.out.println(res);
+        } catch (Exception e) {
+             e.printStackTrace();
+        }
 
 ```
 
@@ -101,7 +91,37 @@
         // CloudAccount和SmnClient只需初始化一次，单例实现即可
         SmnClient smnClient = cloudAccount.getSmnClient();
 ```
+## http参数设置和使用代理  
+以下这个代码示例向您展示了如何设置http参数和使用代理：
+* 1、 创建ClientConfiguration并设置相应参数  
+* 2、 创建服务实例并设置ClientConfiguration  
 
+```
+       //如果需要自定义http参数或者使用代理，可以实例化ClientConfiguration并设置相关参数，
+       // 然后按以下方式实例化CloudAccount
+        ClientConfiguration clientConfiguration = new ClientConfiguration();
+        clientConfiguration.setProxyHost("******");
+        clientConfiguration.setProxyPort(8080);
+        clientConfiguration.setProxyUserName("******");
+        clientConfiguration.setProxyPassword("******");
+
+        // 单位毫秒
+        clientConfiguration.setConnectTimeOut(30000);
+        clientConfiguration.setSocketTimeOut(30000);
+        // 创建CloudAccount， 并设置 clientConfiguration
+        CloudAccount cloudAccount = new CloudAccount("YourAccountUserName",
+                "YourAccountPassword", "YourAccountDomainName",
+                "YourRegionId", clientConfiguration);
+        // 以AKSK方式创建CloudAccount， 并设置 clientConfiguration方式如下
+        // CloudAccount cloudAccount = new CloudAccount( "access key id", 
+        // "secret access key", "cn-north-1", 
+        // clientConfiguration);
+       // CloudAccount和SmnClient只需初始化一次，单例实现即可
+        SmnClient smnClient = cloudAccount.getSmnClient();
+```
+
+# CloudAccount参数说明
+请查阅消息通知服务SDK JAVA开发指南[开始使用章节](http://support.huaweicloud.com/devg-smn-sdk/zh-cn_topic_0085053551.html)  
 # API参考
 API或输入参数相关问题，请查阅[API文档](http://support.hwclouds.com/api-smn/zh-cn_topic_0036017317.html)
 
