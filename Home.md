@@ -10,24 +10,40 @@
 # SDK 获取和安装
 
 ##  获取 JAR 包
-* SMN 服务的JAR 包可以在本项目里获取:[SDK的jar包下载地址](https://github.com/SimpleMessageNotification/smn-sdk-java/tree/master/smn-sdk-java-example/lib)  <br/>
+* SMN 服务的JAR 包可以在本项目里获取:[SDK的jar包下载地址](https://github.com/SimpleMessageNotification/smn-sdk-java/raw/master/smn-sdk-java-example/lib/cloud-java-sdk-smn-1.0.0.jar)  <br/>
 * SMN 服务的JAR 包也可以自行打包获取.
+* SMN 服务所需的第三包可以在本项目里获取:[SDK的第三包下载地址](https://github.com/SimpleMessageNotification/smn-sdk-java/tree/master/smn-sdk-java-example/lib)  <br/>
 
 ## 引入JAR包
-
+### 方式一：在maven项目中引入
+以1.0.0版本的SDK包为例(您可以参考smn-sdk-java-example项目中pom.xml文件)  
+1、将jar放入您的项目中。  
+2、在pom文件中配置依赖项：
+```
+<dependency>
+    <groupId>smn</groupId>
+    <artifactId>cloud-java-sdk-smn</artifactId>
+    <version>1.0.0</version>
+    <scope>system</scope>
+    <systemPath>${project.basedir}/lib/cloud-java-sdk-smn-1.0.0.jar</systemPath>
+</dependency>
+``` 
+### 方式二：在集成开发环境（IDE）中导入JAR包
 * 在Eclipse中，依次选择菜单：工程-> Properties -> Java Build Path -> Add JARs。导入SDK的JAR文件。
 * 在IntelliJ中，依次选择菜单： File -> Project Structure -> Modules -> Dependencies -> "+" -> "Jars or directories"
+
+
 # 开始使用
 
 以下这个代码示例向您展示了调用SMN服务SDK 的 3 个主要步骤：
 
-* 创建服务实例
+* 创建服务实例(以下代码示例给您展示使用华为云账号名、密码方式创建)
 
 * 设置配置对象和请求对象
 
 * 发送请求并处理
 
-## 发送短信样例
+## 发送短信样例 
 ```
        // 设置用户名、密码、DomainName、访问的区域(比如cn-north-1)，
        // 请将以下参数设置为您自己的参数
@@ -73,6 +89,17 @@
         HttpResponse res = smnClient.smsPublish(smsPublishRequest);
         System.out.println(res);
 
+```
+
+## 以AK/SK访问密钥方式创建实例  
+```
+        // aksk authentication
+        CloudAccount cloudAccount = new CloudAccount(
+        "access key id",
+        "secret access key",
+        "YourRegionId");
+        // CloudAccount和SmnClient只需初始化一次，单例实现即可
+        SmnClient smnClient = cloudAccount.getSmnClient();
 ```
 
 # API参考
