@@ -10,9 +10,9 @@
 # SDK 获取和安装
 
 ##  获取 JAR 包
-* SMN 服务的JAR 包可以在本项目里获取:[SDK的jar包下载地址](https://github.com/SimpleMessageNotification/smn-sdk-java/raw/master/smn-sdk-java-example/lib/cloud-java-sdk-smn-1.0.0.jar)  <br/>
-* SMN 服务的JAR 包也可以自行打包获取.
-* SMN 服务所需的第三包可以在本项目里获取:[SDK的第三包下载地址](https://github.com/SimpleMessageNotification/smn-sdk-java/tree/master/smn-sdk-java-example/lib)  <br/>
+* SMN 服务的JAR 包可以在本项目里获取:[SDK的jar包下载地址](https://github.com/SimpleMessageNotification/smn-sdk-java/raw/master/smn-sdk-java-example/lib/cloud-java-sdk-smn-1.0.0.jar)  
+* SMN 服务所需的第三包可以在本项目里获取:[SDK的第三包下载地址](https://github.com/SimpleMessageNotification/smn-sdk-java/tree/master/smn-sdk-java-example/lib)   
+* SMN 服务的JAR 包也可以自行打包获取.  
 
 ## 引入JAR包
 ### 方式一：在maven项目中引入
