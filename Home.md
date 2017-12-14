@@ -58,7 +58,7 @@
         // 构造请求对象
         SmsPublishRequest smsPublishRequest = new SmsPublishRequest();
         // 发送手机号码 号码格式 (+)(国家码)(手机号码)
-        String phone = "+8618565889669";
+        String phone = "+86185*****669";
         // 短信内容
         String message = "test message";
         // 短信签名,需要在消息通知服务的自助页面申请签名，申请办理时间约2天
