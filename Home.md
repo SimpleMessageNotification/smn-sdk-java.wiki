@@ -11,7 +11,7 @@
 
 ##  获取 JAR 包
 * SMN 服务的JAR 包可以在本项目里获取:[SDK的jar包下载地址](https://github.com/SimpleMessageNotification/smn-sdk-java/raw/master/smn-sdk-java-example/lib/cloud-java-sdk-smn-1.0.0.jar)  
-* SMN 服务所需的第三包可以在本项目里获取:[SDK的第三包下载地址](https://github.com/SimpleMessageNotification/smn-sdk-java/tree/master/smn-sdk-java-example/lib)   
+* SMN 服务所需的依赖包可以在本项目里获取:[SDK的依赖包下载地址](https://github.com/SimpleMessageNotification/smn-sdk-java/tree/master/smn-sdk-java-example/lib)   
 * SMN 服务的JAR 包也可以自行打包获取.  
 
 ## 引入JAR包
@@ -60,7 +60,7 @@
         // 发送手机号码 号码格式 (+)(国家码)(手机号码)
         String phone = "+86185*****669";
         // 短信内容
-        String message = "test message";
+        String message = "您的验证码是:1234，请查收";
         // 短信签名,需要在消息通知服务的自助页面申请签名，申请办理时间约2天
         String signId = "6be340e91e52********7e6709104";
 
