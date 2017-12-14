@@ -92,7 +92,7 @@
         SmnClient smnClient = cloudAccount.getSmnClient();
 ```
 ## http参数设置和使用代理  
-以下这个代码示例向您展示了如何设置http参数和使用代理：
+以下这个代码示例向您展示了如何自定义设置http参数和使用代理：
 * 1、 创建ClientConfiguration并设置相应参数  
 * 2、 创建服务实例并设置ClientConfiguration  
 
